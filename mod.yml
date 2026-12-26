@@ -3,6 +3,22 @@ originalAuthor: Crazycatz00 and Svenchu
 description: Are you ready for getting rid of that save file that you kept just to fight Sephiroth without all the game completed? Now you can fight him as many times as you want and show him "how'd he likes that"!
 dependencies: 
 assets:
+- name: 00objentry.bin
+  method: copy
+  source:
+  - name: 00objentry.bin
+- name: 03system.bin
+  method: copy
+  source:
+  - name: 03system.bin
+- name: 07localset.bin
+  method: copy
+  source:
+  - name: 07localset.bin
+- name: libretto-hb.bar
+  method: copy
+  source:
+  - name: libretto-hb.bar
 - name: ard/fr/hb01.ard
   method: copy
   source:
